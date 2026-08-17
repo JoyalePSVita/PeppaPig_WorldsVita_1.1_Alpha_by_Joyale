@@ -21,3 +21,5 @@ Creación: Agosto de 2026
 ⚠️ Aviso
 Peppa Pig WorldsVita es un FanGame no oficial y sin fines comerciales. Este proyecto fue creado como homebrew para PlayStation Vita y no está afiliado, patrocinado ni respaldado por los propietarios oficiales de Peppa Pig.
 Peppa Pig, sus personajes y demás elementos relacionados pertenecen a sus respectivos propietarios.
+
+Donaciones: https://paypal.me/JorgeLeal23
